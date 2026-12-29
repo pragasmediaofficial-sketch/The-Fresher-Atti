@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798132767768,
+      "tag": "0000_site_content_and_admin",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798206264178,
+      "tag": "0001_public_read_site_media",
+      "breakpoints": true
+    }
+  ]
+}
